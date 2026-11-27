@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Price Beacon — Real Black Friday 2026 Deals, Checked</title>
+<meta name="description" content="57 real Black Friday and Cyber Monday 2026 deals, each checked against its store or a deals source. Search, filter by category, store and discount, and see whether each cut is really a deal.">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <div>
+      <p class="wordmark"><span class="beacon" aria-hidden="true"></span>Price Beacon</p>
+      <h1>Real Black Friday deals, checked one by one.</h1>
+      <p class="lede">Every price below was read at its store or in a deals source that names the store, on the date shown on the card. No inflated “was” prices, no made-up listings — and each card says honestly whether the cut is a new low, a strong deal, or just routine.</p>
+    </div>
+    <dl class="stats" aria-label="Deal finder summary">
+      <div><dt>Deals checked</dt><dd id="stat-deals">57</dd></div>
+      <div><dt>Categories</dt><dd>8</dd></div>
+      <div><dt>Stores</dt><dd>4</dd></div>
+      <div><dt>Checked</dt><dd>27 Nov 2026</dd></div>
+    </dl>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="toolbar" aria-label="Find a deal">
+    <label class="search-box">
+      <span class="visually-hidden">Search deals</span>
+      <input id="q" type="search" placeholder="Search a product, brand or store…" autocomplete="off">
+    </label>
+    <div class="filters" role="group" aria-label="Filters">
+      <label>Category
+        <select id="cat"></select>
+      </label>
+      <label>Store
+        <select id="store"></select>
+      </label>
+      <label>At least
+        <select id="minoff">
+          <option value="0">Any discount</option>
+          <option value="20">20% off</option>
+          <option value="30">30% off</option>
+          <option value="40">40% off</option>
+          <option value="50">50% off</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="discount">Biggest discount %</option>
+          <option value="saving">Biggest saving $</option>
+          <option value="price-asc">Price: low to high</option>
+          <option value="price-desc">Price: high to low</option>
+        </select>
+      </label>
+      <label class="check-only"><input type="checkbox" id="newlow"> New lows only</label>
+    </div>
+    <p class="count" id="count" role="status"></p>
+  </section>
+
+  <section id="top" aria-labelledby="top-title">
+    <h2 id="top-title">Biggest cuts today</h2>
+    <ol class="top-list" id="top-list"></ol>
+  </section>
+
+  <section id="results" aria-labelledby="results-title">
+    <h2 id="results-title">All deals</h2>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>No deals match that search. <button type="button" id="clear">Clear the filters</button></p>
+  </section>
+
+  <section id="detail" hidden aria-labelledby="detail-title">
+    <p><a class="back" href="#/">&larr; Back to all deals</a></p>
+    <article class="detail-card" id="detail-card"></article>
+  </section>
+
+  <section class="method" aria-labelledby="method-title">
+    <h2 id="method-title">How a deal earns its badge</h2>
+    <div class="method-grid">
+      <div>
+        <h3>New low</h3>
+        <p>The lowest price the source has tracked for this listing — a record low, not just a cut from list price.</p>
+      </div>
+      <div>
+        <h3>Strong deal</h3>
+        <p>A large genuine cut off the usual price, confirmed by the store or a deals source that names the store.</p>
+      </div>
+      <div>
+        <h3>Routine sale</h3>
+        <p>A real cut, but a small one. Worth it if you need the item now; otherwise it will likely be this cheap again.</p>
+      </div>
+    </div>
+    <p class="method-note">Prices move all day on Black Friday. Every card shows when its price was checked and where it was read — open the store link and confirm the price at checkout before you buy. Store links open the store’s own listing for the exact product.</p>
+    <h3>Sources</h3>
+    <p class="sources">9to5Toys · Product Bible · Android Authority · TrendThread Black Friday diary · BeeBulletin · FlashDealFeed (Target) · ComicBook (Walmart) · GameGavel · BuzzFeed · Yahoo Shopping · Medium Amazon roundup · BetaTechnology · CosasLatinas. Each deal card names its source and check date.</p>
+  </section>
+</main>
+
+<footer class="wrap footer">
+  <p>Price Beacon — a deal finder built for Black Friday 2026. All 57 deals were checked between 12 and 27 November 2026. Prices and availability change; the store’s price at checkout is the one that counts.</p>
+</footer>
+
+<script type="module" src="./app.js"></script>
+</body>
+</html>
